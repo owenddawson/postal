@@ -1,0 +1,6 @@
+{
+	"luau-lsp.sourcemap.rojoProjectFile": "default.project.json",
+	"luau-lsp.platform.type": "roblox",
+	"luau-lsp.completion.imports.useConst": true,
+	"luau-lsp.studioPlugin.enabled": true
+}

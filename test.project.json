@@ -1,0 +1,16 @@
+{
+	"name": "PostalTests",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"Postal": {
+				"$path": "src"
+			}
+		},
+		"ServerStorage": {
+			"UnitTest": {
+				"$path": "tests"
+			}
+		}
+	}
+}

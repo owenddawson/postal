@@ -1,0 +1,10 @@
+[package]
+name = "owenddawson/postal"
+description = "Typed, batched networking for Roblox"
+version = "0.1.0"
+license = "MIT"
+authors = ["owenddawson"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+include = ["src", "src/**", "default.project.json", "wally.toml", "LICENSE.md"]
+exclude = ["**"]

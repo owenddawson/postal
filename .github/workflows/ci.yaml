@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Format and lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Install the tools in aftman.toml
+        uses: ok-nick/setup-aftman@v0.4.2
+
+      - name: StyLua
+        run: stylua --check .
+
+      - name: selene
+        if: always()
+        run: selene .

@@ -1,0 +1,6 @@
+{
+	"name": "Postal",
+	"tree": {
+		"$path": "src"
+	}
+}

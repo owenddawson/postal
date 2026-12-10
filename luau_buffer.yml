@@ -1,0 +1,14 @@
+# buffer.readbits and buffer.writebits are newer than selene's bundled Roblox std.
+---
+globals:
+  buffer.readbits:
+    args:
+      - type: any
+      - type: number
+      - type: number
+  buffer.writebits:
+    args:
+      - type: any
+      - type: number
+      - type: number
+      - type: number

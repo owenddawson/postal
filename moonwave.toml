@@ -1,0 +1,23 @@
+title = "Postal"
+gitRepoUrl = "https://github.com/owenddawson/postal"
+gitSourceBranch = "main"
+classOrder = ["Postal", "Packet", "Signal", "Connection"]
+
+[home]
+enabled = true
+includeReadme = false
+
+[[home.features]]
+title = "Typed"
+description = "Declare a packet once, and Luau checks every send, handler and reply."
+
+[[home.features]]
+title = "Batched"
+description = "Everything sent in a frame travels together, in one buffer per destination."
+
+[[home.features]]
+title = "Guarded"
+description = "The server checks what clients send and limits how much they can send."
+
+[docusaurus]
+tagline = "Typed, batched networking for Roblox"
