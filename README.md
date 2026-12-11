@@ -8,7 +8,7 @@ Add Postal to the dependencies in your `wally.toml`:
 
 ```toml
 [dependencies]
-Postal = "owenddawson/postal@^0.1.0"
+Postal = "owenddawson/postal@^0.1.1"
 ```
 
 Then run:

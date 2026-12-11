@@ -12,7 +12,7 @@ Your own code does not have to use `const`.
 
 ```toml
 [dependencies]
-Postal = "owenddawson/postal@^0.1.0"
+Postal = "owenddawson/postal@^0.1.1"
 ```
 
 Then run:
